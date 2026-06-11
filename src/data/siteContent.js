@@ -27,7 +27,7 @@ export const whatsappDefaultMessage =
 export const images = {
   hero: 'https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=2000&q=80',
   swift:
-    'https://images.unsplash.com/photo-1549924231-f129b911e442?auto=format&fit=crop&w=1400&q=80',
+    'https://assets.kalyanicrm.com/SWIFT/swift-pearl-arctic-white.png',
 }
 
 // -------------------------------------------------------------
